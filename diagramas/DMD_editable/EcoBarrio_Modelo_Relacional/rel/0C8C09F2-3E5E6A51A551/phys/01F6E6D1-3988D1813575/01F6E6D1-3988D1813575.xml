@@ -1,6 +1,0 @@
-<?xml version = '1.0' encoding = 'UTF-8'?>
-<StorageDesignOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.StorageDesignOraclev20c" name="Oracle Database 21c" id="9C0C9FCA-5303-50BE-DCC6-25E5D83286D5" siteID="01F6E6D1-21D0-CFBD-ABDD-3988D1813575" siteName="Oracle Database 21c" siteType="17">
-<createdBy>crisl</createdBy>
-<createdTime>2026-12-01 21:37:57 UTC</createdTime>
-<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
-</StorageDesignOraclev20c>

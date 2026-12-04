@@ -1,7 +1,0 @@
-<?xml version = '1.0' encoding = 'UTF-8'?>
-<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="ECB67B96-4F12-7D55-5EE7-3887F45C40FD" mainViewID="08BA9FE3-2809-98B3-05EE-167E3E109C62">
-<createdBy>crisl</createdBy>
-<createdTime>2026-12-01 21:35:43 UTC</createdTime>
-<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
-<shouldBeOpen>false</shouldBeOpen>
-</LogicalDesign>

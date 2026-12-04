@@ -1,7 +1,0 @@
-<?xml version = '1.0' encoding = 'UTF-8'?>
-<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="C205F717-44F8-FF02-73C7-D0DB699F9765">
-<createdBy>crisl</createdBy>
-<createdTime>2026-12-01 21:35:43 UTC</createdTime>
-<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
-<shouldBeOpen>false</shouldBeOpen>
-</BusinessInfoDesign>
