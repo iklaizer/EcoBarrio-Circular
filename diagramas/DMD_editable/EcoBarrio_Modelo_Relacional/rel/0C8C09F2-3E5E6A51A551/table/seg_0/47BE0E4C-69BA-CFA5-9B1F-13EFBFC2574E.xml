@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="47BE0E4C-69BA-CFA5-9B1F-13EFBFC2574E" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="TIPO_SOCIO">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>TIPO_SOCIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_TIPO_SOCIO" id="A8AC5B14-C57B-100A-0D1B-229D25F47D8F">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>TIPO_SOCIO</sourceObjSchema>
+<sourceObjName>ID_TIPO_SOCIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementStartWith>1000</autoIncrementStartWith>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="NOMBRE" id="DB952222-B5B9-380A-E5C3-1E21F53A5699">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>TIPO_SOCIO</sourceObjSchema>
+<sourceObjName>NOMBRE</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="80B4E999-BB93-6B73-2C5D-70E556EEDF91">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>TIPO_SOCIO</sourceObjSchema>
+<sourceObjName>DESCRIPCION</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 BYTE</dataTypeSize>
+<ownDataTypeParameters>250 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="11E102AA-A502-42EE-2024-C7FAB465A7A5" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="TIPO_SOCIO_PK">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008222</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A8AC5B14-C57B-100A-0D1B-229D25F47D8F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="454A58FA-CA1A-B043-69E4-6D9FD33FA811" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="TIPO_SOCIO_NOMBRE_UN">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008223</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB952222-B5B9-380A-E5C3-1E21F53A5699"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EA423C00-960E-946D-350D-A0CD48464812" containerWithKeyObject="9050FFD5-6F2E-8772-503E-00D61109D73F" localFKIndex="A3544118-EE5D-3419-0C64-6610635C792C" name="FK_MOV_DET">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>FK_MOV_DET</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<referredTableLongName>ECOBARRIO.DETALLE_ENTREGA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DA179848-E6EF-301A-75B5-C33B650AE63C</referredTableID>
+<keyObject>49EE8B0C-987F-D5DD-48DB-820F6BA1BF41</keyObject>
+<referredKeyID>49EE8B0C-987F-D5DD-48DB-820F6BA1BF41</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_ENTREGA,ID_MATERIAL</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

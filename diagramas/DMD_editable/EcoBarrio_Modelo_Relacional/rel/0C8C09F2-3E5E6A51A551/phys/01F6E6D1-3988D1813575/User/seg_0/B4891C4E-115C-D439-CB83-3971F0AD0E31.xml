@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="ECOBARRIO" directorySegmentName="seg_0" id="B4891C4E-115C-D439-CB83-3971F0AD0E31">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjName>ECOBARRIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+</UserOraclev10g>

@@ -1,0 +1,258 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9050FFD5-6F2E-8772-503E-00D61109D73F" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="MOVIMIENTO_PUNTOS">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>MOVIMIENTO_PUNTOS</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MOVIMIENTO" id="98026A10-778D-7EDA-AD49-42EE0489531F">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>ID_MOVIMIENTO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ID_SOCIO" id="93EF2004-C88C-EDB4-2ACF-D9EAD3DF3B5A">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>ID_SOCIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CCC3C1A6-5A5B-1271-C221-893F9CBE6813" referredColumn="1D34F891-8AD7-3169-02AB-C9B4D6A046C2"/>
+<colAssociation fkAssociation="DC3ABD08-CF12-9A28-CF2F-72C6B80955D3" referredColumn="83CF756C-0644-00F0-9CB3-EEC5CC5A17C6"/>
+</associations>
+</Column>
+<Column name="ID_ENTREGA" id="AB50798F-BA6E-36EE-098A-C8CA8FA8354F">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>ID_ENTREGA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EA423C00-960E-946D-350D-A0CD48464812" referredColumn="17CC82C7-6E89-6455-E62C-DD1FBCC51BB6"/>
+<colAssociation fkAssociation="CCC3C1A6-5A5B-1271-C221-893F9CBE6813" referredColumn="1F23A001-99D9-0F57-B3BB-994EA16A1051"/>
+</associations>
+</Column>
+<Column name="ID_MATERIAL" id="7D6EDFBD-4888-EBA1-9E3F-C957A7C89E81">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>ID_MATERIAL</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EA423C00-960E-946D-350D-A0CD48464812" referredColumn="607A1D32-E1A0-96BC-3A7C-FE0165FEF47B"/>
+</associations>
+</Column>
+<Column name="TIPO_MOVIMIENTO" id="BA829918-3E9C-6952-0F29-52C5A483FAA0">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>TIPO_MOVIMIENTO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CANTIDAD_PUNTOS" id="9B6D92A1-E5C2-209C-9B22-AE6488DFE36B">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>CANTIDAD_PUNTOS</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>3</dataTypeScale>
+<ownDataTypeParameters>,18,3</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_MOVIMIENTO" id="74550690-E9BA-B858-0BA0-CA035D80AE3A">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>FECHA_MOVIMIENTO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPCION" id="124474A7-65CF-1E00-3092-F54D0BE908ED">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MOVIMIENTO_PUNTOS</sourceObjSchema>
+<sourceObjName>DESCRIPCION</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 BYTE</dataTypeSize>
+<ownDataTypeParameters>250 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F0B2F531-1692-D63F-74E7-216464A380C8" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="MOVIMIENTO_PUNTOS_PK">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008316</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="98026A10-778D-7EDA-AD49-42EE0489531F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BF9A1259-733F-FCD5-27A7-E33357E181E1" name="UQ_MOV_DET">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>UQ_MOV_DET</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB50798F-BA6E-36EE-098A-C8CA8FA8354F"/>
+<colUsage columnID="7D6EDFBD-4888-EBA1-9E3F-C957A7C89E81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="871567F1-6789-2507-6BDC-861E35FAD207" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="IX_MOV_ENT_SOCIO">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>IX_MOV_ENT_SOCIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB50798F-BA6E-36EE-098A-C8CA8FA8354F"/>
+<colUsage columnID="93EF2004-C88C-EDB4-2ACF-D9EAD3DF3B5A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21B95E16-CE70-1883-D821-E90CFAABC777" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="IX_MOV_SOCIO">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>IX_MOV_SOCIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93EF2004-C88C-EDB4-2ACF-D9EAD3DF3B5A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="68899154-DD84-4C9C-A0DC-9DDF62D7DD95" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="UQ_MOV_DET">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>UQ_MOV_DET</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB50798F-BA6E-36EE-098A-C8CA8FA8354F"/>
+<colUsage columnID="7D6EDFBD-4888-EBA1-9E3F-C957A7C89E81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A3544118-EE5D-3419-0C64-6610635C792C" name="FK_MOV_DET">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB50798F-BA6E-36EE-098A-C8CA8FA8354F"/>
+<colUsage columnID="7D6EDFBD-4888-EBA1-9E3F-C957A7C89E81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BE7E7F43-8440-9A0A-CB5F-BCF37212F9CF" name="FK_MOV_SOCIO_ENT">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB50798F-BA6E-36EE-098A-C8CA8FA8354F"/>
+<colUsage columnID="93EF2004-C88C-EDB4-2ACF-D9EAD3DF3B5A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C9C51AFC-BB41-A41D-5797-8D146961FEBE" name="SYS_C008318">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93EF2004-C88C-EDB4-2ACF-D9EAD3DF3B5A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_MOV_TIPO" directorySegmentName="seg_0" id="B6703679-D8CA-EFDC-A5BA-659010F4C0D4">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>CK_MOV_TIPO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<rule><![CDATA[
+ (tipo_movimiento='ACUMULACION' AND id_entrega IS NOT NULL AND id_material IS NOT NULL AND cantidad_puntos>=0) OR
+ (tipo_movimiento='CANJE' AND id_entrega IS NULL AND id_material IS NULL AND cantidad_puntos<0) OR
+ (tipo_movimiento='AJUSTE' AND id_entrega IS NULL AND id_material IS NULL AND cantidad_puntos<>0)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

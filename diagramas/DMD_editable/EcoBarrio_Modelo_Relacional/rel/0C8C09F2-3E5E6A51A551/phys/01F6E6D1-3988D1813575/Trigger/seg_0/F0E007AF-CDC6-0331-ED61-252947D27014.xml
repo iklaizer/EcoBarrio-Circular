@@ -1,0 +1,39 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TRG_DETALLE_MOVIMIENTO" directorySegmentName="seg_0" id="F0E007AF-CDC6-0331-ED61-252947D27014">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>TRG_DETALLE_MOVIMIENTO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[DECLARE
+    v_socio entrega.id_socio%TYPE;
+BEGIN
+    SELECT id_socio
+    INTO v_socio
+    FROM entrega
+    WHERE id_entrega = :NEW.id_entrega;
+
+    INSERT INTO movimiento_puntos (
+        id_socio,
+        id_entrega,
+        id_material,
+        tipo_movimiento,
+        cantidad_puntos,
+        descripcion
+    )
+    VALUES (
+        v_socio,
+        :NEW.id_entrega,
+        :NEW.id_material,
+        'ACUMULACION',
+        :NEW.kg * :NEW.puntos_kg_aplicados,
+        'Recepcion de residuos'
+    );
+END;
+]]></body>
+<triggerTime>AFTER</triggerTime>
+<owner>B4891C4E-115C-D439-CB83-3971F0AD0E31</owner>
+<table>DA179848-E6EF-301A-75B5-C33B650AE63C</table>
+</TriggerOraclev10g>

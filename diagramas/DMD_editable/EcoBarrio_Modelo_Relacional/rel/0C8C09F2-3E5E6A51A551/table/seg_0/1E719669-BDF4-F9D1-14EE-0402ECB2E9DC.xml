@@ -1,0 +1,174 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1E719669-BDF4-F9D1-14EE-0402ECB2E9DC" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="MATERIAL">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>MATERIAL</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_MATERIAL" id="130799ED-0D6A-003A-23AC-5DBF3B5EF093">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>ID_MATERIAL</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementStartWith>1000</autoIncrementStartWith>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ID_CATEGORIA" id="A442CA2D-66C8-4218-AAAA-F654A262BBC0">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>ID_CATEGORIA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5FC77AD8-7452-F483-0E0C-49933D9AD310" referredColumn="F0D14E65-AD21-AA3F-3BAF-A4C67B1C9F27"/>
+</associations>
+</Column>
+<Column name="NOMBRE" id="6E709839-CDB1-E0BB-B5C2-319E0EEA350C">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>NOMBRE</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PUNTOS_KG" id="C040F2B0-2380-929A-CF54-1A412F3B3A25">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>PUNTOS_KG</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<constraintName>SYS_C008272</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="puntos_kg&gt;=0"/>
+<implementationDef dbType="Oracle Database 21c" definition="puntos_kg&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRECIO_REF_KG" id="420AD45C-95B0-D675-D28B-65432B1FE957">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>PRECIO_REF_KG</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<constraintName>SYS_C008273</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="precio_ref_kg&gt;=0"/>
+<implementationDef dbType="Oracle Database 21c" definition="precio_ref_kg&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FICHA_TECNICA" id="011E057A-4781-51AF-88BE-797EADE5CCC0">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>MATERIAL</sourceObjSchema>
+<sourceObjName>FICHA_TECNICA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<constraintName>CK_MATERIAL_JSON</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<dataTypeSize>4000</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="ficha_tecnica IS JSON (STRICT WITH UNIQUE KEYS)"/>
+<implementationDef dbType="Oracle Database 21c" definition="ficha_tecnica IS JSON (STRICT WITH UNIQUE KEYS)"/>
+</checkConstraint>
+<ownDataTypeParameters>4000,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C7199083-CB7F-89CF-C99E-713963BB28FD" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="MATERIAL_PK">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008275</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="130799ED-0D6A-003A-23AC-5DBF3B5EF093"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="77E4CAEE-F65E-9C54-3907-69409B88ED68" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="MATERIAL_NOMBRE_UN">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008276</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6E709839-CDB1-E0BB-B5C2-319E0EEA350C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="12A0411A-D7D1-24D1-99B6-188E82D31D27" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="IX_MATERIAL_CATEGORIA">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>IX_MATERIAL_CATEGORIA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A442CA2D-66C8-4218-AAAA-F654A262BBC0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="54BE05F8-9FC4-6188-81D8-8A0F9E1A9C20" name="SYS_C008277">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A442CA2D-66C8-4218-AAAA-F654A262BBC0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

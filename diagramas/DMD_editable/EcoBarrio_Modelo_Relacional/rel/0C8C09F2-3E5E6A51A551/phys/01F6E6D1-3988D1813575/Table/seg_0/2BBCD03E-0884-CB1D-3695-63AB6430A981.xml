@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PLANTA_RECICLADORA" directorySegmentName="seg_0" id="2BBCD03E-0884-CB1D-3695-63AB6430A981">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>061EE161-7F06-C850-726F-C9C72C12FB9E</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CORREO" id="1D1379C4-87F4-661B-9C1C-E5D563BEAA26">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RUT" id="4CE08486-A817-2E02-3C0B-22A7B61B3BA7">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE" id="91150E5C-BF6E-2474-1C75-4E74A92BA95E">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_COMUNA" id="B859E973-70FE-F8F8-515F-3FFDD3AF9982">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PLANTA" id="D782170C-8183-2369-0170-222AE37919E3">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="DIRECCION" id="DE7C184A-8812-BAA2-1807-43662045A153">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PLANTA_COMUNA" id="6128624C-273D-FFAD-4C78-0D7FEC34F1D5">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008338" id="98B4D7E3-6EDC-8D7E-BF49-0250285B7C7E">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PLANTA_RECICLADORA_PK" id="CF6B0C05-E6D3-F504-AA56-716A8A6BF590">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<indexSegment>88DEE231-F424-DDF5-9892-286F78AA0F66</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="PLANTA_RECICLADORA_RUT_UN" id="24249F69-D559-1C07-A527-AA5469772F55">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<indexSegment>88DEE231-F424-DDF5-9892-286F78AA0F66</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

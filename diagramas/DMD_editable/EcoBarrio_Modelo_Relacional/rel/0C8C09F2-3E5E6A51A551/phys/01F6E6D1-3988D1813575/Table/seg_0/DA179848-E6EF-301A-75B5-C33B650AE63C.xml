@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DETALLE_ENTREGA" directorySegmentName="seg_0" id="DA179848-E6EF-301A-75B5-C33B650AE63C">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>061EE161-7F06-C850-726F-C9C72C12FB9E</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_ENTREGA" id="17CC82C7-6E89-6455-E62C-DD1FBCC51BB6">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_MATERIAL" id="607A1D32-E1A0-96BC-3A7C-FE0165FEF47B">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="KG" id="CEBED9B6-A8E4-9A33-1CE0-6D9C2B181E1A">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PUNTOS_KG_APLICADOS" id="DE1C853F-7976-2C77-91EB-71AAB5C01B40">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_DETALLE_ENTREGA" id="40FE5509-B08B-EF8A-DCE1-5F6629C6D1C9">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_DET_ENT_MATERIAL" id="D0F42AFE-653E-77B7-37AB-81DB6407929D">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008307" id="00D2F399-BD22-F986-E09D-65BB72321B0A">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008308" id="F4113558-D047-BB00-5784-DB848B9F54BA">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_DETALLE_ENTREGA" id="49EE8B0C-987F-D5DD-48DB-820F6BA1BF41">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<existingIndex>40FE5509-B08B-EF8A-DCE1-5F6629C6D1C9</existingIndex>
+<indexSegment>88DEE231-F424-DDF5-9892-286F78AA0F66</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

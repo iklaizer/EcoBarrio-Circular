@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3BC3CB5E-CD6B-C99C-A9CE-249F2140CDC8" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="DESPACHO">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>DESPACHO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_DESPACHO" id="C447140F-D228-83F2-0AA1-D685940FD5B7">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>DESPACHO</sourceObjSchema>
+<sourceObjName>ID_DESPACHO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<defaultOntNull>true</defaultOntNull>
+<autoIncrementStartWith>1000</autoIncrementStartWith>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ID_PLANTA" id="BB6B2EB4-6D3A-7F30-143E-FB474B0BDF00">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>DESPACHO</sourceObjSchema>
+<sourceObjName>ID_PLANTA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AA4E0917-7023-8CA8-3144-10E875399612" referredColumn="D782170C-8183-2369-0170-222AE37919E3"/>
+</associations>
+</Column>
+<Column name="FECHA_ORDEN" id="91BD2DEB-2740-0351-98CB-90039CE269A5">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>DESPACHO</sourceObjSchema>
+<sourceObjName>FECHA_ORDEN</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_RETIRO" id="86E46CA3-ED02-E90A-D2CA-9C2673B70121">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>DESPACHO</sourceObjSchema>
+<sourceObjName>FECHA_RETIRO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9C3462E3-F0B7-EB9B-3273-AF193199625C" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="DESPACHO_PK">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008343</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C447140F-D228-83F2-0AA1-D685940FD5B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C1ADB78B-161F-D0EB-F468-CC21733FE769" schemaObject="A3C4DD89-CA83-4B93-0049-9E8E25343D77" name="IX_DESPACHO_PLANTA">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>IX_DESPACHO_PLANTA</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB6B2EB4-6D3A-7F30-143E-FB474B0BDF00"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B08369EF-937F-F192-4305-095CD423A660" name="SYS_C008344">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB6B2EB4-6D3A-7F30-143E-FB474B0BDF00"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_DESPACHO_FECHAS" directorySegmentName="seg_0" id="1339AC69-C8A5-D269-D569-722615588607">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>CK_DESPACHO_FECHAS</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<rule><![CDATA[fecha_retiro>=fecha_orden]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,132 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PUNTO_ACOPIO" directorySegmentName="seg_0" id="3BE1C86C-9D08-8697-F00E-CE8AA7373968">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:38:59 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>061EE161-7F06-C850-726F-C9C72C12FB9E</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="NOMBRE" id="17D5CB64-E8C0-74E0-8099-AC879079BA42">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NIVEL_PADRE" id="1F271BE7-6674-A6B5-F13C-807F5CD1EE86">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DIRECCION" id="2956C59C-8F57-237B-D387-F9EA4E9F1146">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PUNTO" id="5EB579D6-A283-57BB-D7F4-B4A198D1C657">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="NIVEL" id="9684D505-1D48-308D-D5CF-959893A8A750">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_COMUNA" id="ABC0811E-1644-59A3-686B-D81637A6D43C">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PADRE" id="CBCB6508-047F-F4F8-9D56-A019639D1BAB">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:00 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PUNTO_COMUNA" id="178AEF89-C5A5-BDD3-D807-D49CB6F7D99A">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IX_PUNTO_PADRE" id="4CD7D415-4243-C43B-E570-36D5897391AC">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_PUNTO_NIVEL" id="8D0B0431-606D-511A-5F2E-ED815341708B">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_SEDE_UNICA" id="E376609B-2705-7450-C3AB-5B9F2E05D64F">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:01 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PUNTO_PADRE" id="5EBBEEBB-FD0B-A630-6600-45BDC91C72A8">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008249" id="959585ED-71BB-8C96-A01B-B1A8E31AA038">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PUNTO_ACOPIO_PK" id="BC1B2268-8A6E-03AC-EDC2-B3690C23CF01">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<schemaObject>A3C4DD89-CA83-4B93-0049-9E8E25343D77</schemaObject>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<indexSegment>88DEE231-F424-DDF5-9892-286F78AA0F66</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="CK_PUNTO_JERARQUIA" id="BD380F6B-6BCF-B7C4-3CEA-8898C032834C">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_PUNTO_NIVEL" id="5970E6F6-ED81-8C7F-F0E2-ABD74F4F4D7B">
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:02 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<segment>88DEE231-F424-DDF5-9892-286F78AA0F66</segment>
+<tableSpace>62909961-580C-C2AC-3191-998645B1D639</tableSpace>
+<existingIndex>8D0B0431-606D-511A-5F2E-ED815341708B</existingIndex>
+<indexSegment>88DEE231-F424-DDF5-9892-286F78AA0F66</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

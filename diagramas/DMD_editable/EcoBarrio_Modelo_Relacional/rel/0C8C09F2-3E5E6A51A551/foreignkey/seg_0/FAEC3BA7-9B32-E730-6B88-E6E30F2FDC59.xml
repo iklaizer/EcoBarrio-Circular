@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FAEC3BA7-9B32-E730-6B88-E6E30F2FDC59" containerWithKeyObject="9316CC12-4AE3-6789-B1BA-8D746B3416BE" localFKIndex="ACA3DB36-A7A2-2ED6-0AB4-2F46BD2FE70F" name="SYS_C008297">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>SYS_C008297</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<referredTableLongName>ECOBARRIO.CAMPANA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AE5E095E-87A5-7A13-6F19-4AB5A3667F7A</referredTableID>
+<keyObject>65410D5B-72F1-DCA8-F041-D8FA4823AF7F</keyObject>
+<referredKeyID>65410D5B-72F1-DCA8-F041-D8FA4823AF7F</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>ID_CAMPANA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,28 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TRG_MOVIMIENTO_SALDO" directorySegmentName="seg_0" id="31D71B74-0B22-D779-C3F4-0AC3B96EA570">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>TRG_MOVIMIENTO_SALDO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[BEGIN
+    UPDATE socio
+    SET saldo_puntos =
+        saldo_puntos + :NEW.cantidad_puntos
+    WHERE id_socio = :NEW.id_socio
+    AND saldo_puntos + :NEW.cantidad_puntos >= 0;
+
+    IF SQL%ROWCOUNT = 0 THEN
+        RAISE_APPLICATION_ERROR(
+            -20008,
+            'Saldo insuficiente o socio inexistente'
+        );
+    END IF;
+END;
+]]></body>
+<triggerTime>AFTER</triggerTime>
+<owner>B4891C4E-115C-D439-CB83-3971F0AD0E31</owner>
+<table>9050FFD5-6F2E-8772-503E-00D61109D73F</table>
+</TriggerOraclev10g>

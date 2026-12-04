@@ -1,0 +1,54 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TRG_ENTREGA_INICIO" directorySegmentName="seg_0" id="FC9D6120-DA54-CA71-B229-498236D9BF86">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>TRG_ENTREGA_INICIO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[DECLARE
+    v_inicio DATE;
+    v_fin DATE;
+BEGIN
+    BEGIN
+        SELECT id_monitor
+        INTO :NEW.id_monitor
+        FROM monitor
+        WHERE usuario_oracle =
+            SYS_CONTEXT('USERENV','SESSION_USER')
+        AND estado = 'ACTIVO';
+
+    EXCEPTION
+        WHEN NO_DATA_FOUND THEN
+            RAISE_APPLICATION_ERROR(
+                -20007,
+                'Registrador no habilitado'
+            );
+    END;
+
+    :NEW.kg_total := 0;
+
+    IF :NEW.id_campana IS NOT NULL THEN
+
+        SELECT fecha_inicio, fecha_fin
+        INTO v_inicio, v_fin
+        FROM campana
+        WHERE id_campana = :NEW.id_campana;
+
+        IF TRUNC(:NEW.fecha) NOT BETWEEN
+           TRUNC(v_inicio) AND TRUNC(v_fin) THEN
+
+            RAISE_APPLICATION_ERROR(
+                -20001,
+                'Fecha fuera de la campana'
+            );
+
+        END IF;
+    END IF;
+END;
+]]></body>
+<triggerTime>BEFORE</triggerTime>
+<owner>B4891C4E-115C-D439-CB83-3971F0AD0E31</owner>
+<table>9316CC12-4AE3-6789-B1BA-8D746B3416BE</table>
+</TriggerOraclev10g>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="TRG_ENTREGA_CONTEXTO" directorySegmentName="seg_0" id="651941F0-3C2E-12B4-BC99-610174A32B78">
+<sourceConnName>ECO_ADMIN</sourceConnName>
+<sourceObjSchema>ECOBARRIO</sourceObjSchema>
+<sourceObjName>TRG_ENTREGA_CONTEXTO</sourceObjName>
+<createdBy>crisl</createdBy>
+<createdTime>2026-12-01 21:39:03 UTC</createdTime>
+<ownerDesignName>EcoBarrio_Modelo_Relacional</ownerDesignName>
+<actions>UPDATE</actions>
+<body><![CDATA[BEGIN
+    RAISE_APPLICATION_ERROR(
+        -20002,
+        'Contexto de entrega inmutable'
+    );
+END;
+]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>1F23A001-99D9-0F57-B3BB-994EA16A1051, 1D34F891-8AD7-3169-02AB-C9B4D6A046C2, 49AE25BC-AA66-2298-9FCD-BEB81C1F857B, 6297C279-6D40-C1F0-7EC5-21C37022343F, 3ADA544A-2696-BA6C-9009-36E640D2F32C, 1C8EEC93-B234-AB2B-EA2E-4BF65180870D, 8373CF14-508F-C69C-D6B6-C6D5549D1558</columns>
+<owner>B4891C4E-115C-D439-CB83-3971F0AD0E31</owner>
+<table>9316CC12-4AE3-6789-B1BA-8D746B3416BE</table>
+</TriggerOraclev10g>
